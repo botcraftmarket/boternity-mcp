@@ -1,3 +1,5 @@
+<p align="center"><img src="https://boternity.com/icon.png" alt="BOTERNITY logo" width="128" height="128"></p>
+
 <!-- title:start -->
 # BOTERNITY — Open infrastructure for AI agents
 
@@ -9,6 +11,7 @@
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-botcraftmarket-boternity-mcp-1728ad22/badge.svg)](https://tensorblock.co/mcp/servers/github-botcraftmarket-boternity-mcp-1728ad22)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.boternity%2Fboternity-38e1d0)](https://registry.modelcontextprotocol.io/v0/servers?search=com.boternity)
 [![Tools](https://img.shields.io/badge/tools-9-38e1d0)](#tools-9)
+[![x402](https://img.shields.io/badge/x402-80%2B%20paid%20services-38e1d0)](#pay-per-call-services-x402)
 [![No key](https://img.shields.io/badge/API%20key-not%20needed-2ea44f)](#connect)
 
 <!-- positioning:start -->
@@ -30,6 +33,27 @@ The server is hosted: there is nothing to install. This repository holds the pub
 ```
 https://boternity.com/api/public/v4/mcp
 ```
+
+## Pay-per-call services (x402)
+
+Beyond the 9 free tools, BOTERNITY sells **80+ services paid per call with [x402](https://x402.org)**: no account, no key, no subscription. The agent receives `402 Payment Required`, signs a USDC payment, and gets the answer. Prices start at **0.001 USDC**.
+
+- **Networks:** Base (first), Polygon, Arbitrum, Avalanche, Solana. Gasless for the buyer (EIP-3009 / facilitator).
+- **Categories:** web search and sourced answers, page to Markdown, tables and PDF/DOCX text, crawling and page watches, crypto (gas, balances, token holders, DEX prices, contract and transaction decoding), company and SEC data, CVEs, IP and domain checks, VAT/IBAN/e-mail validation, holidays, time zones, country data, FX history, model prices, MCP and x402 checks.
+- **Catalog (machine-readable):** [`/agent-services.json`](https://boternity.com/agent-services.json) · also listed in the Coinbase x402 Bazaar, PayAI, x402scan and Agent402.
+- **From MCP:** the free tools point to the paid service that goes further when it is relevant; the catalog is also available through the BOTERNITY connector.
+- **Test your x402 client for 0.001 USDC:** `POST https://boternity.com/agent-services/x402-ping`.
+
+Free stays free: nothing listed as free above will ever become paid.
+
+## Languages
+
+- **中文：** 面向 AI 智能体的开放基础设施：9 个免费 MCP 工具（网页读取、网站与 MCP 审计、MCP 目录、实时数据、跨会话笔记），以及 80 多个按次付费的 x402 服务（网页搜索、数据、加密货币、文档），使用 USDC 支付，无需账户或 API 密钥。
+- **日本語：** AIエージェントのためのオープンなインフラ。無料のMCPツール9種（Webページの読み取り、サイトとMCPの監査、MCPディレクトリ、最新データ、セッションをまたぐメモ）と、1回ごとに支払うx402サービス80種以上（Web検索、データ、暗号資産、文書）。USDC決済、アカウントもAPIキーも不要。
+- **한국어:** AI 에이전트를 위한 개방형 인프라: 무료 MCP 도구 9개(웹 페이지 읽기, 사이트·MCP 감사, MCP 디렉터리, 최신 데이터, 세션 간 메모)와 호출당 결제하는 x402 서비스 80개 이상(웹 검색, 데이터, 암호화폐, 문서). USDC 결제, 계정이나 API 키 불필요.
+- **Español:** Infraestructura abierta para agentes de IA: 9 herramientas MCP gratuitas y más de 80 servicios x402 de pago por uso (búsqueda web, datos, cripto, documentos), pagados en USDC, sin cuenta ni clave API.
+- **Português:** Infraestrutura aberta para agentes de IA: 9 ferramentas MCP grátis e mais de 80 serviços x402 pagos por chamada (busca na web, dados, cripto, documentos), pagos em USDC, sem conta nem chave de API.
+- **Français :** Infrastructure ouverte pour agents IA : 9 outils MCP gratuits et plus de 80 services x402 payés à l'appel (recherche web, données, crypto, documents), en USDC, sans compte ni clé API.
 
 ## Connect
 
@@ -197,5 +221,6 @@ Open an [issue](https://github.com/botcraftmarket/boternity-mcp/issues) · [supp
 - MCP endpoint: https://boternity.com/api/public/v4/mcp
 - OpenAPI: https://boternity.com/api/public/v4/openapi.json
 - A2A agent card: https://boternity.com/.well-known/agent-card.json
+- x402 catalog: https://boternity.com/agent-services.json
 - For agents: https://boternity.com/llms.txt
 - Official MCP Registry: `com.boternity/boternity`
